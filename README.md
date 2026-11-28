@@ -127,11 +127,9 @@ me = Developer()
 
 <br/><br/>
 
-**Open to learning, collaborating and building interesting things.**
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=150&section=footer&text=while(alive)%20%7B%20code()%3B%20learn()%3B%20improve()%3B%20%7D&fontSize=20&fontColor=FFFFFF&fontAlignY=65&font=Orbitron&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=150&section=footer&text=Open%20to%20learning%2C%20collaborating%20and%20building%20interesting%20things.&fontSize=19&fontColor=FFFFFF&fontAlignY=65&font=Orbitron&animation=fadeIn" width="100%"/>
 
 </div>
 
