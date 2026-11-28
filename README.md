@@ -129,8 +129,10 @@ me = Developer()
 
 **Open to learning, collaborating and building interesting things.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=120&section=footer" width="100%"/>
+<div align="center">
 
-### `while(alive) { code(); learn(); improve(); }`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=150&section=footer&text=while(alive)%20%7B%20code()%3B%20learn()%3B%20improve()%3B%20%7D&fontSize=20&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" width="100%"/>
+
+</div>
 
 </div>
