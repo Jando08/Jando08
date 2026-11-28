@@ -1,118 +1,136 @@
  <div align="center">
 
-# Alejandro Parra (Andro)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:06B6D4&height=220&section=header&text=ANDRO&fontSize=85&fontColor=FFFFFF&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20DATA%20ENGINEER&descSize=16&descAlignY=60&animation=fadeIn" width="100%"/>
 
-### Junior Data Engineer | Backend Developer
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Andro+%F0%9F%91%8B;Building+software+and+working+with+data;Turning+ideas+into+real+solutions;Code.+Learn.+Improve.+Repeat." alt="Typing SVG"/>
 
-**Building systems. Working with data. Solving problems through code.**
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Jando08&style=flat-square&color=6366f1" alt="Profile views"/>
-
-[LinkedIn](https://linkedin.com/in/alejandro-parra-leyva) · [Instagram](https://instagram.com/andronova.98) · [Email](mailto:alejandroleyva.0805@hotmail.com)
+<img src="https://komarev.com/ghpvc/?username=Jando08&style=for-the-badge&color=312E81&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/Jando08?style=for-the-badge&color=0891B2&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/stars/Jando08?style=for-the-badge&color=7C3AED&label=STARS"/>
 
 </div>
 
 ---
 
-## About Me
+## `01` — Who Am I?
 
-I'm a Software Engineering student from **Sinaloa, Mexico**, interested in building reliable software solutions and developing data-driven systems.
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Andro"
+        self.role = "Junior Data Engineer"
+        self.location = "Sinaloa, Mexico 🇲🇽"
+        self.focus = ["Backend Development", "Data Engineering"]
+        self.languages = ["C#", "Python", "PHP"]
+        self.environment = "Linux 🐧"
 
-My main areas of interest are **Backend Development** and **Data Engineering**, where I enjoy working with databases, designing APIs, writing efficient code, and exploring technologies that help transform raw data into useful information.
+    def motto(self):
+        return "Code. Learn. Improve. Repeat."
 
-- 🎓 Software Engineering student.
-- 💻 Focused on backend development and database management.
-- 📊 Exploring Data Engineering with Python.
-- 🐧 Linux enthusiast and open-source technology enthusiast.
-- 🐳 Interested in containerization, automation, and cloud technologies.
-- 🌱 Constantly learning and improving my technical skills.
 
-## Technical Skills
+me = Developer()
+```
 
-### Programming Languages
+🎓 Software Engineering student passionate about technology, software development, and data.
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-</p>
+💻 I enjoy building backend applications, designing databases, and developing solutions that turn complex problems into simple systems.
 
-### Backend Development
+📊 Currently exploring the world of Data Engineering with Python.
 
-<p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-</p>
+---
 
-### Databases
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-</p>
-
-### Tools & Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-</p>
-
-## Currently Learning
-
-My current learning path is focused on strengthening my foundations in Data Engineering.
-
-- 🐍 Python for Data Engineering.
-- 📊 Data processing and transformation.
-- 🗄️ Database design and optimization.
-- ☁️ Cloud technologies and data infrastructure.
-
-## GitHub Statistics
+## `02` — Tech Arsenal
 
 <div align="center">
 
-<img height="180em" src="https://streak-stats.demolab.com?user=Jando08&theme=tokyonight&hide_border=true"/>
+### 💻 Languages
+
+<img src="https://skillicons.dev/icons?i=cs,python,php&theme=dark" />
+
+### ⚙️ Backend & Frameworks
+
+<img src="https://skillicons.dev/icons?i=dotnet,fastapi&theme=dark" />
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
+<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+
+### 🛠️ Tools & Environment
+
+<img src="https://skillicons.dev/icons?i=docker,git,linux,azure,vscode&theme=dark" />
+
+</div>
+
+---
+
+## `03` — Current Focus
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING-06B6D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ROADMAP-DATA_ENGINEERING-7C3AED?style=for-the-badge"/>
+
+</div>
+
+| Area | Focus |
+|:---|:---|
+| 🐍 Python | Data processing and automation |
+| 📊 Data Engineering | Data pipelines and ETL |
+| 🗄️ SQL | Database management and optimization |
+| ☁️ Cloud | Azure and cloud infrastructure |
+| 🐳 DevOps | Docker and Linux environments |
+
+---
+
+## `04` — GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jando08&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=7C3AED&text_color=FFFFFF&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jando08&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF"/>
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jando08&theme=tokyonight" width="95%"/>
-
-</div>
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Jando08/Jando08/output/pacman-contribution-graph-dark.svg" width="95%" alt="Contribution graph"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=Jando08&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=38BDF8&currStreakLabel=38BDF8"/>
 
 </div>
 
 ---
 
-## Let's Connect
+## `05` — Contribution Activity
 
-I'm always interested in connecting with people who enjoy software development, technology, and continuous learning.
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Jando08/Jando08/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pacman contribution graph"/>
+
+</div>
+
+---
+
+## `06` — Find Me Around The Web
 
 <div align="center">
 
 <a href="https://linkedin.com/in/alejandro-parra-leyva">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://instagram.com/andronova.98">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 <a href="mailto:alejandroleyva.0805@hotmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=microsoftoutlook&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### Code. Learn. Improve. Repeat.
+**Open to learning, collaborating and building interesting things.**
 
-<sub>Made with curiosity and a passion for technology. 🇲🇽</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=120&section=footer" width="100%"/>
+
+### `while(alive) { code(); learn(); improve(); }`
 
 </div>
