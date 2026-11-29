@@ -53,10 +53,10 @@ me = Developer()
 
 <img src="https://skillicons.dev/icons?i=dotnet,fastapi&theme=dark" />
 
-### 🗄️ Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
-<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+### 🗄️ Databases<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" alt="SQL Server"/>
+</p>
 
 ### 🛠️ Tools & Environment
 
